@@ -6,14 +6,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.3229902327821,
-          34.79092767189669
+          -99.75696483427862,
+          36.1450427548751
+        ]
+      },
+      "properties": {
+        "id": "G0FE79F92",
+        "type": "contact",
+        "date": "2026-12-31",
+        "recent": true,
+        "isNew": false,
+        "title": "Alien UFO Sightings (@alienufosightings): \"Check out my new post!\" - Substack",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: Substack.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "Substack|https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mQU9IbjltdDBMWmRZbm1SbDRSUVo",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.46565242135462,
+          38.17694408000358
         ]
       },
       "properties": {
         "id": "G5742E106",
         "type": "ufo",
-        "date": "2026-12-29",
+        "date": "2026-12-31",
         "recent": true,
         "isNew": false,
         "title": "Pentagon releases declassified UFO files from various federal agencies - ABC News - Breaking News, Latest News and Videos",
@@ -30,56 +54,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.3013228714522,
-          35.68100142250395
-        ]
-      },
-      "properties": {
-        "id": "G7DF3A524",
-        "type": "lights_sky",
-        "date": "2026-12-31",
-        "recent": true,
-        "isNew": true,
-        "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year - The Irish Times",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: The Irish Times.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "The Irish Times|https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2g1Z2xVOElHZWQ1X0Z5RzFDd2V",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.323091349773,
-          34.31482761524801
-        ]
-      },
-      "properties": {
-        "id": "G10C2EF24",
-        "type": "ufo",
-        "date": "2026-12-22",
-        "recent": true,
-        "isNew": false,
-        "title": "The Galileo Project Observatory Does Not Confirm UFOs Above Arlington & Winchester, Massachusetts… - Medium",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: Medium.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Medium|https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjRmUGRuSmlwSHVNZ1ZDNDV4MHc",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.54529466145938,
-          39.84608351591925
+          -94.79039279115719,
+          36.30594149935543
         ]
       },
       "properties": {
@@ -102,8 +78,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.34513668630842,
-          37.920870609153525
+          -102.2730203923222,
+          34.90412144167646
+        ]
+      },
+      "properties": {
+        "id": "G10C2EF24",
+        "type": "ufo",
+        "date": "2026-12-22",
+        "recent": true,
+        "isNew": false,
+        "title": "The Galileo Project Observatory Does Not Confirm UFOs Above Arlington & Winchester, Massachusetts… - Avi Loeb – Medium",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: Avi Loeb – Medium.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "Avi Loeb – Medium|https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjRmUGRuSmlwSHVNZ1ZDNDV4MHc",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.53964798585464,
+          36.092024962709004
+        ]
+      },
+      "properties": {
+        "id": "G7DF3A524",
+        "type": "lights_sky",
+        "date": "2026-12-31",
+        "recent": true,
+        "isNew": false,
+        "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year - The Irish Times",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: The Irish Times.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "The Irish Times|https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2g1Z2xVOElHZWQ1X0Z5RzFDd2V",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.98777116134214,
+          39.01953214493095
         ]
       },
       "properties": {
@@ -126,128 +150,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.17316288789354,
-          40.22624029449375
-        ]
-      },
-      "properties": {
-        "id": "G76E6B8E3",
-        "type": "lights_sky",
-        "date": "2026-12-31",
-        "recent": true,
-        "isNew": true,
-        "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year - London Evening Standard",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: London Evening Standard.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "London Evening Standard|https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1pEX251SkV6VkVIemNGVHV1OGF",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.94067511529802,
-          42.08060253628536
-        ]
-      },
-      "properties": {
-        "id": "G436A0A41",
-        "type": "ufo",
-        "date": "2026-12-11",
-        "recent": true,
-        "isNew": false,
-        "title": "Pentagon releases new batch of UFO files, including unexplained sighting reported this year - TriYakNews.com",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: TriYakNews.com.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "TriYakNews.com|https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTBhZE5YOTdSQ2pBS0N3UmhuYll",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.44824004616463,
-          42.8995690704525
-        ]
-      },
-      "properties": {
-        "id": "G5B6C298F",
-        "type": "lights_sky",
-        "date": "2026-12-25",
-        "recent": true,
-        "isNew": false,
-        "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs - Fox News",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: Fox News.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Fox News|https://news.google.com/rss/articles/CBMipgFBVV95cUxOQTZNQ0VhVmJMQzNzbUF0alRMRkt",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.90396291086306,
-          43.768683318297484
-        ]
-      },
-      "properties": {
-        "id": "GACB3BA42",
-        "type": "ufo",
-        "date": "2026-12-18",
-        "recent": true,
-        "isNew": false,
-        "title": "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952 - U.S. News & World Report",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: U.S. News & World Report.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "U.S. News & World Report|https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmxUWmMxdUNBZHFmU01HVnNfb1N",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -93.91871080109063,
-          35.91476463141337
-        ]
-      },
-      "properties": {
-        "id": "G23B05BA9",
-        "type": "lights_sky",
-        "date": "2026-12-31",
-        "recent": true,
-        "isNew": true,
-        "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year - BreakingNews.ie",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: BreakingNews.ie.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "재경일보|BreakingNews.ie|https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGJkRHdxRTJfUmRKNzdGeG5tWnJ|https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lVGQ4WE12YXFmTGc1ZzkwTGFoRHd",
-        "source_count": 4
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -93.0606324948334,
-          39.47909480542675
+          -94.92655713740797,
+          39.35235973045396
         ]
       },
       "properties": {
@@ -270,22 +174,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.59454971036574,
-          40.30409226319239
+          -99.82051060167647,
+          40.09225229171294
         ]
       },
       "properties": {
-        "id": "GB1C600D5",
-        "type": "lights_sky",
-        "date": "2026-12-29",
+        "id": "GB47340B9",
+        "type": "ufo",
+        "date": "2026-12-31",
         "recent": true,
         "isNew": false,
-        "title": "Mysterious lights and fiery objects: Shetland's UFO sightings of 1992 - Shetland Times",
-        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: Shetland Times.",
+        "title": "US pilot shooting down UFO among most shocking declassified videos of 2026 - see the top 9 secret files released - The Sun",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: The Sun.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "Shetland Times|https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVgtVnRFMW1wRU5aOWdQY0NDMzF",
+        "sources": "The Sun|https://news.google.com/rss/articles/CBMifkFVX3lxTE1DZF9RUDBmTUpQcHRqX25YV1prSkx",
         "source_count": 2
       }
     },
@@ -294,8 +198,104 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.27343265126659,
-          38.0833492913992
+          -96.1352241975425,
+          38.144170829539505
+        ]
+      },
+      "properties": {
+        "id": "GACB3BA42",
+        "type": "ufo",
+        "date": "2026-12-18",
+        "recent": true,
+        "isNew": false,
+        "title": "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952 - U.S. News & World Report",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: U.S. News & World Report.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "U.S. News & World Report|https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmxUWmMxdUNBZHFmU01HVnNfb1N",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12023830148112,
+          37.51429587439525
+        ]
+      },
+      "properties": {
+        "id": "G76E6B8E3",
+        "type": "lights_sky",
+        "date": "2026-12-31",
+        "recent": true,
+        "isNew": false,
+        "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year - London Evening Standard",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: London Evening Standard.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "London Evening Standard|https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1pEX251SkV6VkVIemNGVHV1OGF",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.29192786280514,
+          38.354267499243434
+        ]
+      },
+      "properties": {
+        "id": "G0B0628B3",
+        "type": "ufo",
+        "date": "2026-09-30",
+        "recent": true,
+        "isNew": false,
+        "title": "Haywood County radio host captures possible UFO sighting on video - WBBJ-TV",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: WBBJ-TV.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "WBBJ-TV|https://news.google.com/rss/articles/CBMijAFBVV95cUxONkFPZWlRbGwxOEtTajNEZDJuek5",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.5939562138774,
+          40.066037367218854
+        ]
+      },
+      "properties": {
+        "id": "G5B6C298F",
+        "type": "lights_sky",
+        "date": "2026-12-25",
+        "recent": true,
+        "isNew": false,
+        "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs - Fox News",
+        "description": "Google News. Búsqueda: 'ufo sighting'. Fuente: Fox News.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "Fox News|https://news.google.com/rss/articles/CBMipgFBVV95cUxOQTZNQ0VhVmJMQzNzbUF0alRMRkt",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.91141450133733,
+          34.618485464626566
         ]
       },
       "properties": {
@@ -318,8 +318,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.86264852397294,
-          37.99837253752901
+          -96.41481899366367,
+          38.53253824740552
         ]
       },
       "properties": {
@@ -342,8 +342,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.36406758042123,
-          36.93802694618553
+          -96.3973837362172,
+          40.234228551729004
         ]
       },
       "properties": {
@@ -366,8 +366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.42532297795645,
-          37.36848100199802
+          -99.69932066087075,
+          42.13434154649233
         ]
       },
       "properties": {
@@ -390,8 +390,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.30693448911973,
-          42.73016524675783
+          -99.70422015883041,
+          39.0330469778907
         ]
       },
       "properties": {
@@ -414,8 +414,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -94.46465077969671,
-          41.78627152116954
+          -98.65346823162933,
+          34.99427537184775
         ]
       },
       "properties": {
@@ -438,8 +438,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.97902176789928,
-          36.42978790311779
+          -96.70183946133575,
+          42.10342431817737
         ]
       },
       "properties": {
@@ -462,8 +462,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.074050700637,
-          36.36180336869417
+          -101.54685411185879,
+          39.643109651258534
         ]
       },
       "properties": {
@@ -486,8 +486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.56744489495046,
-          40.54876676692123
+          -102.29277503863047,
+          43.02621039709231
         ]
       },
       "properties": {
@@ -510,8 +510,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.66212041168973,
-          38.77817591873065
+          -100.83249359363988,
+          37.83473555966527
         ]
       },
       "properties": {
@@ -534,8 +534,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.64741883276739,
-          34.40035111406444
+          -95.23189798719473,
+          37.86950840939853
+        ]
+      },
+      "properties": {
+        "id": "GA5CD3B7D",
+        "type": "uso",
+        "date": "2026-05-08",
+        "recent": true,
+        "isNew": false,
+        "title": "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) - U.S. Department of War (.gov)",
+        "description": "Google News. Búsqueda: 'alien encounter'. Fuente: U.S. Department of War (.gov).",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "U.S. Department of War (.gov)|https://news.google.com/rss/articles/CBMiPEFVX3lxTE81SlIyNXc5SFBlVkYwdDlFTjVWZnh",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.16800797746426,
+          34.9028373948038
         ]
       },
       "properties": {
@@ -558,32 +582,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.92160240484533,
-          41.38600579628039
-        ]
-      },
-      "properties": {
-        "id": "G84A60870",
-        "type": "contact",
-        "date": "2026-11-10",
-        "recent": true,
-        "isNew": false,
-        "title": "Nicko McBrain on Lemmy, UFO Encounter + Life in Iron Maiden - Loudwire",
-        "description": "Google News. Búsqueda: 'alien encounter'. Fuente: Loudwire.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Loudwire|https://news.google.com/rss/articles/CBMib0FVX3lxTE9vTXFPT2Vfdnk2YnNwYUtaSUs5NXh",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -93.82020367862489,
-          38.917313017120335
+          -96.27768041418555,
+          39.0111552217715
         ]
       },
       "properties": {
@@ -606,8 +606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.02893210479365,
-          39.435548920124155
+          -99.94739650229161,
+          38.00517832219901
         ]
       },
       "properties": {
@@ -630,8 +630,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.46552688913432,
-          38.690290647004076
+          -95.38634456573311,
+          37.22351170885439
         ]
       },
       "properties": {
@@ -654,8 +654,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.71012627195327,
-          18.808947397106518
+          77.09562752473465,
+          18.963060613468723
         ]
       },
       "properties": {
@@ -678,8 +678,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -94.4276571022114,
-          42.94258003381546
+          -99.79463932630864,
+          40.333233789977086
         ]
       },
       "properties": {
@@ -702,8 +702,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.97840741949324,
-          34.85058854459177
+          -100.58298162372988,
+          37.07211517416525
         ]
       },
       "properties": {
@@ -726,8 +726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.79893213071976,
-          35.97551636013097
+          -102.1265838202336,
+          41.666222536589515
         ]
       },
       "properties": {
@@ -750,8 +750,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6631006067883547,
-          55.47420223321115
+          -3.345282747300632,
+          55.545170336602965
         ]
       },
       "properties": {
@@ -774,8 +774,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.69288743477381,
-          41.961355510816496
+          -102.80999280296399,
+          35.679853808102706
         ]
       },
       "properties": {
@@ -798,8 +798,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.52083494856448,
-          43.01678057667854
+          -100.99926829222508,
+          34.54624554603418
+        ]
+      },
+      "properties": {
+        "id": "GB1C600D5",
+        "type": "lights_sky",
+        "date": "2026-12-29",
+        "recent": true,
+        "isNew": false,
+        "title": "Mysterious lights and fiery objects: Shetland's UFO sightings of 1992 - Shetland Times",
+        "description": "Google News. Búsqueda: 'strange lights sky'. Fuente: Shetland Times.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "Shetland Times|https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVgtVnRFMW1wRU5aOWdQY0NDMzF",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.66821655292902,
+          35.294299111682655
         ]
       },
       "properties": {
@@ -822,22 +846,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.27942105569656,
-          36.99449630655273
+          -97.29893676205336,
+          40.94975401294231
         ]
       },
       "properties": {
-        "id": "GCF55A625",
+        "id": "G50D31EE3",
         "type": "lights_sky",
-        "date": "2026-06-19",
+        "date": "2026-09-04",
         "recent": true,
         "isNew": false,
-        "title": "11 More Mysterious Lights Found In The Pre-Satellite Sky, And They Cluster Around The Same Years - IFLScience",
-        "description": "Google News. Búsqueda: 'strange lights sky'. Fuente: IFLScience.",
+        "title": "Report of Unusual Light in Sky - Citizen app",
+        "description": "Google News. Búsqueda: 'strange lights sky'. Fuente: Citizen app.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "IFLScience|https://news.google.com/rss/articles/CBMi1AFBVV95cUxORnhQVWsyYTFjeHF5b2ItRVVMR0h",
+        "sources": "Citizen app|https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DTGlLa29wd2ktVnoyN192QkRWc09",
         "source_count": 2
       }
     },
@@ -846,8 +870,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.83123904256283,
-          40.77035768294158
+          -100.2299227134905,
+          42.41256350664477
         ]
       },
       "properties": {
@@ -870,8 +894,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.4276864826682,
-          40.77178122589959
+          -100.01867408673857,
+          42.81526175041405
         ]
       },
       "properties": {
@@ -894,8 +918,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.70799360893929,
-          37.67368191241943
+          -98.84832188211718,
+          41.101076519667764
+        ]
+      },
+      "properties": {
+        "id": "GC8756585",
+        "type": "uso",
+        "date": "2026-12-26",
+        "recent": true,
+        "isNew": false,
+        "title": "Footage of Unidentified Aerial Phenomenon over West Sea Released; Identity Remains Unsolved - 재경일보",
+        "description": "Google News. Búsqueda: 'unidentified aerial phenomenon'. Fuente: 재경일보.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "재경일보|https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lVGQ4WE12YXFmTGc1ZzkwTGFoRHd",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.22496428048288,
+          37.37724650705836
         ]
       },
       "properties": {
@@ -918,8 +966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.54137671398402,
-          35.17725083320065
+          -95.09329069811398,
+          40.05769093134868
         ]
       },
       "properties": {
@@ -942,8 +990,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.36636588546955,
-          41.71456011502122
+          -97.54964797177564,
+          34.46045151265136
         ]
       },
       "properties": {
@@ -966,8 +1014,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.97296667214336,
-          41.90648034670693
+          -94.21679384089755,
+          41.42830009309661
         ]
       },
       "properties": {
@@ -990,8 +1038,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.38542376909001,
-          34.64210510022792
+          -94.47904644313289,
+          34.181713837821135
         ]
       },
       "properties": {
@@ -1014,8 +1062,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.2771090169858,
-          38.83495588195427
+          -100.42641428582156,
+          34.01410350956073
         ]
       },
       "properties": {
@@ -1038,8 +1086,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.07961642648726,
-          41.38785404147484
+          -102.35555359344357,
+          37.808966337066984
+        ]
+      },
+      "properties": {
+        "id": "GA9275FC3",
+        "type": "ufo",
+        "date": "2026-07-11",
+        "recent": true,
+        "isNew": false,
+        "title": "Pentagon Releases New UFO Records Detailing Decades of Unexplained Aerial Encounters - People.com",
+        "description": "Google News. Búsqueda: 'unidentified aerial phenomenon'. Fuente: People.com.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "People.com|https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF96S0FNRkUtZXdvdXpGZEtScjF",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.00736928099833,
+          43.39086234743823
         ]
       },
       "properties": {
@@ -1062,56 +1134,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.61047716727266,
-          35.23856664010692
-        ]
-      },
-      "properties": {
-        "id": "GE101201A",
-        "type": "ufo",
-        "date": "2026-07-14",
-        "recent": true,
-        "isNew": false,
-        "title": "Did the US government successfully lure UFOs? New documents fuel debate - Cybernews",
-        "description": "Google News. Búsqueda: 'unidentified aerial phenomenon'. Fuente: Cybernews.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Cybernews|https://news.google.com/rss/articles/CBMiakFVX3lxTE5jTWVPR2dCUXBIcDlXSEJ1YXZvd3F",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.06711587107804,
-          42.32572543088434
-        ]
-      },
-      "properties": {
-        "id": "GA5CD3B7D",
-        "type": "uso",
-        "date": "2026-05-08",
-        "recent": true,
-        "isNew": false,
-        "title": "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) - U.S. Department of War (.gov)",
-        "description": "Google News. Búsqueda: 'unidentified aerial phenomenon'. Fuente: U.S. Department of War (.gov).",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "U.S. Department of War (.gov)|https://news.google.com/rss/articles/CBMiPEFVX3lxTE81SlIyNXc5SFBlVkYwdDlFTjVWZnh",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.69900287357926,
-          27.308997136814803
+          -86.55497840098938,
+          25.139016533659603
         ]
       },
       "properties": {
@@ -1134,8 +1158,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.92679883142037,
-          25.034148401444053
+          -93.25553170263701,
+          22.51291885617343
         ]
       },
       "properties": {
@@ -1158,8 +1182,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.21137267893047,
-          21.93038153867931
+          -87.38373906170658,
+          20.817691862475854
         ]
       },
       "properties": {
@@ -1182,56 +1206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.54007855293246,
-          40.23606236352687
-        ]
-      },
-      "properties": {
-        "id": "GD6C8DCA6",
-        "type": "uso",
-        "date": "2026-04-24",
-        "recent": true,
-        "isNew": false,
-        "title": "The New York Times. . Explorers found a golden blob in the ocean near Alaska in 2023 that has perplexed researchers and enthusiasts of the deep sea. After more than two years of investigation, the NOAA said this week that researchers had identified it. https://nyti.ms/4sVgLNq - Facebook",
-        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: Facebook.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Facebook|https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHY2VklZWlhyNE9mU2ZCVDdOa1d",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          129.25113574954347,
-          37.56528117885344
-        ]
-      },
-      "properties": {
-        "id": "G0E62FFD6",
-        "type": "uso",
-        "date": "2026-05-10",
-        "recent": true,
-        "isNew": false,
-        "title": "South Korean Investigation Shows Unidentified Projectiles Struck HMM Ship - The Maritime Executive",
-        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: The Maritime Executive.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "The Maritime Executive|https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGttX29FeE1FdC1oWTdVaG5KZGl",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.63765769306576,
-          29.415641115061113
+          -89.11071115173378,
+          26.75301534804265
         ]
       },
       "properties": {
@@ -1254,22 +1230,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.08653824605679,
-          37.75667186940978
+          -74.26028811609204,
+          41.06647003716821
         ]
       },
       "properties": {
-        "id": "GB07FF02B",
+        "id": "GD6C8DCA6",
         "type": "uso",
         "date": "2026-04-24",
         "recent": true,
         "isNew": false,
-        "title": "Scientists identify mysterious 'golden orb' found in ocean - USA Today",
-        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: USA Today.",
+        "title": "The New York Times. . Explorers found a golden blob in the ocean near Alaska in 2023 that has perplexed researchers and enthusiasts of the deep sea. After more than two years of investigation, the NOAA said this week that researchers had identified it. https://nyti.ms/4sVgLNq - Facebook",
+        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: Facebook.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "USA Today|https://news.google.com/rss/articles/CBMirwFBVV95cUxNakRPYVhFX1B3dHJUSjVJQk9BVlY",
+        "sources": "Facebook|https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHY2VklZWlhyNE9mU2ZCVDdOa1d",
         "source_count": 2
       }
     },
@@ -1278,8 +1254,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.75541704815129,
-          39.98989389089444
+          -73.93071412697124,
+          40.02370497656359
         ]
       },
       "properties": {
@@ -1302,8 +1278,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.04503751107575,
-          23.401671768855536
+          128.58978052582054,
+          36.30843219984675
+        ]
+      },
+      "properties": {
+        "id": "G0E62FFD6",
+        "type": "uso",
+        "date": "2026-05-10",
+        "recent": true,
+        "isNew": false,
+        "title": "South Korean Investigation Shows Unidentified Projectiles Struck HMM Ship - The Maritime Executive",
+        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: The Maritime Executive.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "The Maritime Executive|https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGttX29FeE1FdC1oWTdVaG5KZGl",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.20027965985297,
+          28.0302243011855
         ]
       },
       "properties": {
@@ -1326,8 +1326,80 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.73049747255507,
-          26.133971799903293
+          -98.60968507828215,
+          38.54963296578765
+        ]
+      },
+      "properties": {
+        "id": "GB07FF02B",
+        "type": "uso",
+        "date": "2026-04-24",
+        "recent": true,
+        "isNew": false,
+        "title": "Scientists identify mysterious 'golden orb' found in ocean - USA Today",
+        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: USA Today.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "USA Today|https://news.google.com/rss/articles/CBMirwFBVV95cUxNakRPYVhFX1B3dHJUSjVJQk9BVlY",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.59110436970228,
+          23.20484386929745
+        ]
+      },
+      "properties": {
+        "id": "GED9BACDD",
+        "type": "uso",
+        "date": "2025-10-24",
+        "recent": true,
+        "isNew": false,
+        "title": "UFO App Logs Mysterious Underwater Sightings - Marine Technology News",
+        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: Marine Technology News.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "Marine Technology News|https://news.google.com/rss/articles/CBMihwFBVV95cUxObUhUNzF2a1FnUGprWG9DRTFHMmF",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.38551737031965,
+          23.24108496756945
+        ]
+      },
+      "properties": {
+        "id": "GA6898C2C",
+        "type": "uso",
+        "date": "2024-03-05",
+        "recent": true,
+        "isNew": false,
+        "title": "Baltic Sea Anomaly & the Mystery of the Strange UFO Object - Marine Insight",
+        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: Marine Insight.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "Marine Insight|https://news.google.com/rss/articles/CBMihgFBVV95cUxNTGVTY09lLXFfSXVmOXFqZ1F0NXJ",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.04883334589411,
+          21.365264637468734
         ]
       },
       "properties": {
@@ -1350,56 +1422,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.63465781921927,
-          41.43026598486318
-        ]
-      },
-      "properties": {
-        "id": "G374B9A56",
-        "type": "uso",
-        "date": "2026-04-24",
-        "recent": true,
-        "isNew": false,
-        "title": "Golden Blob, a Mystery From the Deep Sea, Is Identified - The New York Times",
-        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: The New York Times.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "The New York Times|https://news.google.com/rss/articles/CBMie0FVX3lxTE1rOXNDdzh2WjQzbUhUSEhKT3JDUVZ",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.35828509673124,
-          23.415971507097805
-        ]
-      },
-      "properties": {
-        "id": "GAAFEA134",
-        "type": "uso",
-        "date": "2025-12-05",
-        "recent": true,
-        "isNew": false,
-        "title": "NOAA finds a ‘golden orb’ of unknown origin on a deep ocean expedition - Earth.com",
-        "description": "Google News. Búsqueda: 'unidentified object ocean sea'. Fuente: Earth.com.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Earth.com|https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmcxNTY3aDloSzBvOGpSemNxX1J",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -93.46307707240943,
-          27.28084065236913
+          -86.91934773005833,
+          20.34292092931219
         ]
       },
       "properties": {
@@ -1422,8 +1446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.0781143758065,
-          21.018110063881775
+          -86.79287203142546,
+          29.616495227189162
         ]
       },
       "properties": {
@@ -1446,8 +1470,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.27550377498169,
-          24.930087978461508
+          -87.72296073039027,
+          27.65257094628157
         ]
       },
       "properties": {
@@ -1470,32 +1494,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.92388237852195,
-          27.676790561542255
-        ]
-      },
-      "properties": {
-        "id": "GED9BACDD",
-        "type": "uso",
-        "date": "2025-10-24",
-        "recent": true,
-        "isNew": false,
-        "title": "UFO App Logs Mysterious Underwater Sightings - Marine Technology News",
-        "description": "Google News. Búsqueda: 'underwater ufo lights ocean'. Fuente: Marine Technology News.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Marine Technology News|https://news.google.com/rss/articles/CBMihwFBVV95cUxObUhUNzF2a1FnUGprWG9DRTFHMmF",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.59895438413047,
-          22.337287937488814
+          -85.73610419296554,
+          20.417739689768958
         ]
       },
       "properties": {
@@ -1518,8 +1518,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.96670885464079,
-          23.524925779549434
+          -93.5515972066667,
+          26.32716211940665
         ]
       },
       "properties": {
@@ -1542,8 +1542,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.41219983622061,
-          38.61767488079689
+          -97.28428850976918,
+          40.15788616548577
         ]
       },
       "properties": {
@@ -1566,8 +1566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.91759782627646,
-          39.77995993106763
+          -96.2368484919088,
+          39.0929404779041
         ]
       },
       "properties": {
@@ -1590,8 +1590,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -91.70717273026598,
-          26.845188888022538
+          -93.34082348960109,
+          28.811989660392836
         ]
       },
       "properties": {
@@ -1614,8 +1614,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.60357034367661,
-          25.002061471899893
+          -90.03941133449996,
+          24.345174768037122
         ]
       },
       "properties": {
@@ -1638,8 +1638,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.64519765778614,
-          23.42574808632223
+          -86.41144690551579,
+          22.21723754848662
         ]
       },
       "properties": {
@@ -1648,12 +1648,12 @@
         "date": "2025-09-22",
         "recent": true,
         "isNew": false,
-        "title": "Every Conspiracy About Underwater UFOs Explained - Grunge",
-        "description": "Google News. Búsqueda: 'underwater ufo lights ocean'. Fuente: Grunge.",
+        "title": "Every Conspiracy About Underwater UFOs Explained - grunge.com",
+        "description": "Google News. Búsqueda: 'underwater ufo lights ocean'. Fuente: grunge.com.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "Grunge|https://news.google.com/rss/articles/CBMidEFVX3lxTE11SE9Ra0Z2a1A1blEzVTJlVlJjUUZ",
+        "sources": "grunge.com|https://news.google.com/rss/articles/CBMidEFVX3lxTE11SE9Ra0Z2a1A1blEzVTJlVlJjUUZ",
         "source_count": 2
       }
     },
@@ -1662,22 +1662,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.71676195534465,
-          23.756715900480543
+          -98.84022762198832,
+          18.777642085566637
         ]
       },
       "properties": {
-        "id": "GBB752D8F",
-        "type": "ufo",
-        "date": "2026-12-11",
+        "id": "G00618E36",
+        "type": "volcano",
+        "date": "2026-07-02",
         "recent": true,
         "isNew": false,
-        "title": "3 avistamientos recientes de OVNIS en México captados en video que nadie ha podido explicar en 2026 - TV Azteca",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: TV Azteca.",
+        "title": "Los lugares de México donde más aseguran haber visto OVNIs; del Popocatépetl a la Zona del Silencio - W Radio",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: W Radio.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "TV Azteca|https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGZhMGRCNThrQUtYaUFNdFdYMmI",
+        "sources": "W Radio|https://news.google.com/rss/articles/CBMizAFBVV95cUxNUi03SldSbWFXdWtUWFQ2Z2w4V0I",
         "source_count": 2
       }
     },
@@ -1686,200 +1686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.73004421356009,
-          22.240136287821812
-        ]
-      },
-      "properties": {
-        "id": "GE5CB4081",
-        "type": "contact",
-        "date": "2026-12-23",
-        "recent": true,
-        "isNew": false,
-        "title": "Una mujer en Paraguay grabó a una supuesta \"familia de extraterrestres\" a plena luz del día - El Heraldo de México",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: El Heraldo de México.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMWwtYnJjdHZVQlc1Q0g4ODV0cXV|Univision|El Heraldo de México|https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRmxiMHBqYVA3bDRURzlkZGtSZVh",
-        "source_count": 4
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.70405974246505,
-          24.476621870546616
-        ]
-      },
-      "properties": {
-        "id": "G1C1BF92C",
-        "type": "lights_sky",
-        "date": "2026-11-14",
-        "recent": true,
-        "isNew": false,
-        "title": "¿Eran OVNIs? Extrañas luces aparecen en el cielo de México | VIDEO - ABC Noticias",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: ABC Noticias.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "ABC Noticias|https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFI0T2VtWE1QOFNWWE9MS2lvSFQ",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.81686202025568,
-          25.307094981260775
-        ]
-      },
-      "properties": {
-        "id": "GA6D732F6",
-        "type": "ufo",
-        "date": "2026-10-21",
-        "recent": true,
-        "isNew": false,
-        "title": "¿Encontraron al “chupacabras”? Famoso investigador de ovnis alega el hallazgo en la frontera entre Estados Unidos y México - Infobae",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: Infobae.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "Infobae|https://news.google.com/rss/articles/CBMi_gFBVV95cUxNejdtUG4xMTBvVUdHZENvQkxXUk1",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.63596078965506,
-          23.46187466625635
-        ]
-      },
-      "properties": {
-        "id": "GB3F796EF",
-        "type": "lights_sky",
-        "date": "2026-12-10",
-        "recent": true,
-        "isNew": false,
-        "title": "¿Ovnis en México? Captan misteriosas luces en Toluca - El Telégrafo (por eliminar)",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: El Telégrafo (por eliminar).",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "El Telégrafo (por eliminar)|https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXhIOHVZTFdFNGNvVGNEZ3FoYTh",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.53038456107345,
-          22.042575696826535
-        ]
-      },
-      "properties": {
-        "id": "G8780CE9B",
-        "type": "ufo",
-        "date": "2026-11-13",
-        "recent": true,
-        "isNew": false,
-        "title": "VIDEO | ¿OVNI en México? Protección Civil aclara que estela luminosa en el cielo fue el cohete Starship de SpaceX - Grupo Marmor",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: Grupo Marmor.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "Grupo Marmor|https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQzR3Q3JOR2lIZHJ4NXJMQzIxRWU",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -100.90181905625488,
-          24.41363738723454
-        ]
-      },
-      "properties": {
-        "id": "G1B4307BD",
-        "type": "contact",
-        "date": "2026-12-17",
-        "recent": true,
-        "isNew": false,
-        "title": "Parecía una invasión extraterrestre: captan extrañas luces en tres estados de México y muchos pensaron en OVNIS - TV Azteca",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: TV Azteca.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "TV Azteca|https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb0ZMekp3b2FGdktaNmZRTjZmQ0h",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.48532896275393,
-          24.380488270321067
-        ]
-      },
-      "properties": {
-        "id": "G66E2F6DA",
-        "type": "ufo",
-        "date": "2026-12-01",
-        "recent": true,
-        "isNew": false,
-        "title": "El misterioso caso Coyame, la historia de un supuesto ovni que habría chocado con una avioneta en Chihuahua, México - El Sol de México",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: El Sol de México.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "El Sol de México|https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWHplWHk3b2RrZnZZMnhZR1dobWp",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -100.76181989349371,
-          21.903353099940407
-        ]
-      },
-      "properties": {
-        "id": "G80DB575E",
-        "type": "contact",
-        "date": "2026-12-20",
-        "recent": true,
-        "isNew": false,
-        "title": "Captan supuesta figura extraterrestre debajo de un puente en México | VIDEO - El Heraldo de México",
-        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: El Heraldo de México.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "El Heraldo de México|https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNHlISTFHZzRDSjM5OFBaNnhKN05",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.269575895052,
-          24.047571198687912
+          -102.50969515443664,
+          24.745746027101603
         ]
       },
       "properties": {
@@ -1902,22 +1710,94 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.65704047711732,
-          25.445911796186184
+          -103.8018906777735,
+          25.208818393387673
         ]
       },
       "properties": {
-        "id": "G4E7262FE",
-        "type": "ufo",
-        "date": "2026-12-09",
+        "id": "G1C1BF92C",
+        "type": "lights_sky",
+        "date": "2026-11-14",
         "recent": true,
         "isNew": false,
-        "title": "Captan supuestos OVNIS volando cerca del Aeropuerto de Toluca | VIDEO - El Heraldo de México",
+        "title": "¿Eran OVNIs? Extrañas luces aparecen en el cielo de México | VIDEO - ABC Noticias",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: ABC Noticias.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "ABC Noticias|https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFI0T2VtWE1QOFNWWE9MS2lvSFQ",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.34601423099231,
+          25.215129826273394
+        ]
+      },
+      "properties": {
+        "id": "GA6D732F6",
+        "type": "ufo",
+        "date": "2026-10-21",
+        "recent": true,
+        "isNew": false,
+        "title": "¿Encontraron al “chupacabras”? Famoso investigador de ovnis alega el hallazgo en la frontera entre Estados Unidos y México - Infobae",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: Infobae.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Infobae|https://news.google.com/rss/articles/CBMi_gFBVV95cUxNejdtUG4xMTBvVUdHZENvQkxXUk1",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.46191837549699,
+          21.89444816682324
+        ]
+      },
+      "properties": {
+        "id": "GAB8CD976",
+        "type": "ufo",
+        "date": "2026-05-29",
+        "recent": true,
+        "isNew": false,
+        "title": "MILENIO. . #DOMINGA | Esta es la historia del hombre que convirtió recortes de periódicos, videos en VHS y documentos oficiales en la mayor memoria ufológica de México.\nA Alfonso Salazar le han obsesionado los ovnis por 50 años. No colecciona, construye memoria. Y su trabajo implica el archivo más grande en LATAM.\nHoy colabora con Jaime Maussan, el ufólogo mexicano más reconocido internacionalmente, en las investigaciones históricas de archivo que sostienen los reportajes de su canal. \nLaura Sánchez Ley y Archivero traen este texto para la #DOMINGA100 de esta semana.\nhttps://mile.io/4duDICF - Facebook",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: Facebook.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Facebook|https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcmJzZWl2NlVFUElaeTdlRWRDTDh",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.68681197828451,
+          22.598835245873012
+        ]
+      },
+      "properties": {
+        "id": "GE5CB4081",
+        "type": "contact",
+        "date": "2026-12-23",
+        "recent": true,
+        "isNew": false,
+        "title": "Una mujer en Paraguay grabó a una supuesta \"familia de extraterrestres\" a plena luz del día - El Heraldo de México",
         "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: El Heraldo de México.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "El Heraldo de México|https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWNBXzl6S3hlZ0tfX1lZS01Ob0p",
+        "sources": "El Heraldo de México|https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRmxiMHBqYVA3bDRURzlkZGtSZVh",
         "source_count": 2
       }
     },
@@ -1926,22 +1806,118 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.33976758872588,
-          25.17151763037382
+          -100.88547536933648,
+          21.812397089238893
         ]
       },
       "properties": {
-        "id": "G10DCCE62",
+        "id": "G8780CE9B",
         "type": "ufo",
-        "date": "2026-11-19",
+        "date": "2026-11-13",
         "recent": true,
         "isNew": false,
-        "title": "¿Son ovnis? Captan misteriosas esferas de metal en los cielos de México - TV Azteca",
+        "title": "VIDEO | ¿OVNI en México? Protección Civil aclara que estela luminosa en el cielo fue el cohete Starship de SpaceX - Grupo Marmor",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: Grupo Marmor.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Grupo Marmor|https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQzR3Q3JOR2lIZHJ4NXJMQzIxRWU",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.90991283018377,
+          22.650908675261455
+        ]
+      },
+      "properties": {
+        "id": "G66E2F6DA",
+        "type": "ufo",
+        "date": "2026-12-01",
+        "recent": true,
+        "isNew": false,
+        "title": "El misterioso caso Coyame, la historia de un supuesto ovni que habría chocado con una avioneta en Chihuahua, México - El Sol de México",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: El Sol de México.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "El Sol de México|https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWHplWHk3b2RrZnZZMnhZR1dobWp",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20928205125391,
+          18.460210173116494
+        ]
+      },
+      "properties": {
+        "id": "G60D5A554",
+        "type": "lights_sky",
+        "date": "2026-11-06",
+        "recent": true,
+        "isNew": false,
+        "title": "¿OVNIS en CDMX? La verdad detrás de las misteriosas luces al sur de la ciudad - Luz Noticias",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: Luz Noticias.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Luz Noticias|https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWZyYlZ0TlFaaXNqRzRoMXZMb1l",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.75486346996934,
+          22.79549559610051
+        ]
+      },
+      "properties": {
+        "id": "G5B06ECF0",
+        "type": "ufo",
+        "date": "2026-11-14",
+        "recent": true,
+        "isNew": false,
+        "title": "Captan supuesto OVNI en Querétaro tras suspensión de vuelos en Estados Unidos y desatan teorías en redes - Debate",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: Debate.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Debate|https://news.google.com/rss/articles/CBMi6wFBVV95cUxOelRJdG9obDRUNjBKWDNjZmRpTm0",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.24225164403308,
+          23.317667018157298
+        ]
+      },
+      "properties": {
+        "id": "GBB752D8F",
+        "type": "ufo",
+        "date": "2026-12-11",
+        "recent": true,
+        "isNew": false,
+        "title": "3 avistamientos recientes de OVNIS en México captados en video que nadie ha podido explicar en 2026 - TV Azteca",
         "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: TV Azteca.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "TV Azteca|https://news.google.com/rss/articles/CBMiogFBVV95cUxPVkp5X0tGeEVvZ0UwbHdGMlVqd0V",
+        "sources": "TV Azteca|https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGZhMGRCNThrQUtYaUFNdFdYMmI",
         "source_count": 2
       }
     },
@@ -1950,8 +1926,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.70687792809125,
-          21.470246881324655
+          -101.3523743918989,
+          24.12607452454315
+        ]
+      },
+      "properties": {
+        "id": "GD1E058FF",
+        "type": "ufo",
+        "date": "2026-11-26",
+        "recent": true,
+        "isNew": false,
+        "title": "Jaime Maussan revela un inusual avistamiento OVNI en Nuevo León - El Heraldo de México",
+        "description": "Google News. Búsqueda: 'avistamiento ovni México'. Fuente: El Heraldo de México.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "El Heraldo de México|https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQllHek53S1ExTnA3aHpTaTBNWkh",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.09184974930818,
+          20.657709831986125
         ]
       },
       "properties": {
@@ -1959,7 +1959,7 @@
         "type": "lights_sky",
         "date": "2026-12-31",
         "recent": true,
-        "isNew": true,
+        "isNew": false,
         "title": "Año Viejo se despide con misteriosas luces en el cielo de Toluca: video - UnoTV",
         "description": "Google News. Búsqueda: 'luces extrañas cielo México'. Fuente: UnoTV.",
         "witnesses": 0,
@@ -1974,8 +1974,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.13974014599167,
-          19.930138992557577
+          -99.72765277607039,
+          20.42497390944758
         ]
       },
       "properties": {
@@ -1998,8 +1998,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.85753032966643,
-          23.865319062424856
+          -103.6510122933364,
+          21.72952546883558
         ]
       },
       "properties": {
@@ -2022,8 +2022,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.39715911629261,
-          18.63829125460509
+          -107.24989958309924,
+          22.41943044184577
         ]
       },
       "properties": {
@@ -2046,8 +2046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.02432160164831,
-          19.860502177738898
+          -98.1616998841297,
+          19.644565215809777
         ]
       },
       "properties": {
@@ -2070,8 +2070,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.45102098441014,
-          19.459359906521655
+          -99.72985426147481,
+          19.768875693872058
         ]
       },
       "properties": {
@@ -2085,8 +2085,8 @@
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDA2dzIxM2ZoWnNSdVdJaUpxWGR|La Crónica de Hoy|https://news.google.com/rss/articles/CBMigAJBVV95cUxNdzNIYW9nOEVkUmJURFJSYjhlcmp|Radio Fórmula|https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEpick1lNG0tbktNeHpjeVFUUnQ|Quinta Fuerza",
-        "source_count": 6
+        "sources": "La Crónica de Hoy|https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDA2dzIxM2ZoWnNSdVdJaUpxWGR",
+        "source_count": 2
       }
     },
     {
@@ -2094,8 +2094,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.12820329009294,
-          22.523253563067758
+          -101.17881948652303,
+          21.894914581695815
         ]
       },
       "properties": {
@@ -2118,8 +2118,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.30886007828312,
-          24.728228513152406
+          -106.54201804048287,
+          27.328566858211957
         ]
       },
       "properties": {
@@ -2142,22 +2142,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.8129322442862,
-          19.179343601271018
+          -104.63043079846707,
+          21.712197502674467
         ]
       },
       "properties": {
-        "id": "G01E16F97",
+        "id": "GDF824726",
         "type": "lights_sky",
-        "date": "2026-11-06",
+        "date": "2026-11-14",
         "recent": true,
         "isNew": false,
-        "title": "Captan extraño fenómeno en el cielo de CdMx: \"Luces fijas y en forma de triángulo\" | VIDEO - MILENIO",
-        "description": "Google News. Búsqueda: 'luces extrañas cielo México'. Fuente: MILENIO.",
+        "title": "Mientras todos piensan que llegaron los ovnis, esto explican las autoridades sobre extrañas luces en el cielo (VIDEO) - Radio Fórmula",
+        "description": "Google News. Búsqueda: 'luces extrañas cielo México'. Fuente: Radio Fórmula.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "MILENIO|https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0JHTThZMHN3ck1xM2tsSjhhbXF",
+        "sources": "Radio Fórmula|https://news.google.com/rss/articles/CBMigAJBVV95cUxNdzNIYW9nOEVkUmJURFJSYjhlcmp",
         "source_count": 2
       }
     },
@@ -2166,8 +2166,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.80593503756637,
-          18.861777365356655
+          -98.71407352192026,
+          18.825320110162092
+        ]
+      },
+      "properties": {
+        "id": "G01E16F97",
+        "type": "lights_sky",
+        "date": "2026-11-06",
+        "recent": true,
+        "isNew": false,
+        "title": "Captan extraño fenómeno en el cielo de CdMx: \"Luces fijas y en forma de triángulo\" | VIDEO - Milenio",
+        "description": "Google News. Búsqueda: 'luces extrañas cielo México'. Fuente: Milenio.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Récord|Milenio|https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHhSb3ZNUk0zeFhFMHhYNnhoT3N|https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0JHTThZMHN3ck1xM2tsSjhhbXF",
+        "source_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.88113809413407,
+          27.058378920185074
         ]
       },
       "properties": {
@@ -2190,32 +2214,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.53897184403614,
-          18.730118353469337
-        ]
-      },
-      "properties": {
-        "id": "G60D5A554",
-        "type": "lights_sky",
-        "date": "2026-11-06",
-        "recent": true,
-        "isNew": false,
-        "title": "¿OVNIS en CDMX? La verdad detrás de las misteriosas luces al sur de la ciudad - Luz Noticias",
-        "description": "Google News. Búsqueda: 'OVNI CDMX Ciudad de México'. Fuente: Luz Noticias.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "Luz Noticias|https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWZyYlZ0TlFaaXNqRzRoMXZMb1l",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.68042383548591,
-          18.674997686578312
+          -98.61797530872694,
+          18.691214129877743
         ]
       },
       "properties": {
@@ -2238,56 +2238,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.14037171682241,
-          19.951860663950875
-        ]
-      },
-      "properties": {
-        "id": "G4E1F74C3",
-        "type": "lights_sky",
-        "date": "2026-11-06",
-        "recent": true,
-        "isNew": false,
-        "title": "¿OVNIS en CDMX? Revelan qué eran las misteriosas luces en el cielo - Récord",
-        "description": "Google News. Búsqueda: 'OVNI CDMX Ciudad de México'. Fuente: Récord.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "Récord|https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHhSb3ZNUk0zeFhFMHhYNnhoT3N",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.33268787202735,
-          20.31666604984874
-        ]
-      },
-      "properties": {
-        "id": "GEDA2D8AE",
-        "type": "lights_sky",
-        "date": "2026-11-07",
-        "recent": true,
-        "isNew": false,
-        "title": "¿OVNI en CDMX? Captan extrañas luces en el cielo sobre el Estadio Azteca - PostaMx",
-        "description": "Google News. Búsqueda: 'OVNI CDMX Ciudad de México'. Fuente: PostaMx.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "PostaMx|https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmZlN1pYUEs1OE9LYXd1RTIzVjd",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -100.07943157881671,
-          18.604626971725075
+          -98.14663329388205,
+          19.416492970629303
         ]
       },
       "properties": {
@@ -2310,8 +2262,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.76997149527638,
-          19.537506625660917
+          -100.03922240180896,
+          18.871117157341523
+        ]
+      },
+      "properties": {
+        "id": "GEDA2D8AE",
+        "type": "lights_sky",
+        "date": "2026-11-07",
+        "recent": true,
+        "isNew": false,
+        "title": "¿OVNI en CDMX? Captan extrañas luces en el cielo sobre el Estadio Azteca - PostaMx",
+        "description": "Google News. Búsqueda: 'OVNI CDMX Ciudad de México'. Fuente: PostaMx.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "PostaMx|https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmZlN1pYUEs1OE9LYXd1RTIzVjd",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.76278351861181,
+          19.18948732473615
         ]
       },
       "properties": {
@@ -2334,8 +2310,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.24575109330577,
-          18.879583797370213
+          -98.38544464704319,
+          18.946506773383874
         ]
       },
       "properties": {
@@ -2358,8 +2334,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.97968658760075,
-          18.78094301085154
+          -99.05523132893683,
+          19.87663455715894
         ]
       },
       "properties": {
@@ -2382,8 +2358,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.18936589497349,
-          18.94464893125215
+          -98.27610342685382,
+          19.80640190923475
         ]
       },
       "properties": {
@@ -2397,8 +2373,8 @@
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "UnoTV|https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWVHQVlUZG9iNzgtcUVyYWZfRmh|https://news.google.com/rss/articles/CBMitwFBVV95cUxPWHRxYjVrbDlUYm1FakYtR3c0UEp",
-        "source_count": 3
+        "sources": "UnoTV|https://news.google.com/rss/articles/CBMitwFBVV95cUxPWHRxYjVrbDlUYm1FakYtR3c0UEp",
+        "source_count": 2
       }
     },
     {
@@ -2406,8 +2382,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.99830218452064,
-          18.233770472530047
+          -99.44565920730084,
+          19.38359401354105
         ]
       },
       "properties": {
@@ -2430,8 +2406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.20144790241046,
-          18.306092906094783
+          -98.30632706040636,
+          19.68502832172197
         ]
       },
       "properties": {
@@ -2454,8 +2430,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.04255309841659,
-          18.461379443114623
+          -98.07239422147944,
+          19.438891872947583
+        ]
+      },
+      "properties": {
+        "id": "G6173EC7A",
+        "type": "volcano",
+        "date": "2024-05-08",
+        "recent": true,
+        "isNew": false,
+        "title": "Captan extraño y enorme objeto luminoso cerca del volcán Popocatépetl [Video] - El Sol de México",
+        "description": "Google News. Búsqueda: 'Popocatépetl objeto extraño'. Fuente: El Sol de México.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "El Sol de México|https://news.google.com/rss/articles/CBMixwFBVV95cUxNTlRHNUlESm05N1NaOXpWNU45Ny1",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.49220913108411,
+          20.01911545937585
         ]
       },
       "properties": {
@@ -2478,32 +2478,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.26324526420919,
-          19.533383568193642
-        ]
-      },
-      "properties": {
-        "id": "G5E94EA4E",
-        "type": "lights_sky",
-        "date": "2025-06-06",
-        "recent": true,
-        "isNew": false,
-        "title": "¿Extraños objetos en el Popocatépetl? Captan inusual tren de luces - El Sol de México",
-        "description": "Google News. Búsqueda: 'Popocatépetl objeto extraño'. Fuente: El Sol de México.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "El Sol de México|https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0IxS01jblpEZjQzajQ5QWhDdlJ",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.64251087486414,
-          19.258842597866103
+          -99.50946664626669,
+          19.63405770583241
         ]
       },
       "properties": {
@@ -2526,8 +2502,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.43943072596386,
-          18.48097379434195
+          -99.17629558015405,
+          19.015245906866276
         ]
       },
       "properties": {
@@ -2550,8 +2526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.21423062430488,
-          18.09239098863145
+          -98.36985087279623,
+          19.31380589320366
         ]
       },
       "properties": {
@@ -2574,8 +2550,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.9019398648934,
-          18.509812965083338
+          -97.85787588358876,
+          19.46276790999399
         ]
       },
       "properties": {
@@ -2598,8 +2574,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.46356687465448,
-          19.897938905416424
+          -99.21939676017617,
+          18.33859469348982
         ]
       },
       "properties": {
@@ -2622,8 +2598,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.5632145984528,
-          18.923734151838744
+          -97.88288928543088,
+          19.746115976963527
         ]
       },
       "properties": {
@@ -2646,22 +2622,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.22664110754836,
-          18.61590811804568
+          -98.09182123210184,
+          19.401153324466776
         ]
       },
       "properties": {
-        "id": "G4B3E292F",
-        "type": "volcano",
-        "date": "2023-07-01",
+        "id": "G5E94EA4E",
+        "type": "lights_sky",
+        "date": "2025-06-06",
         "recent": true,
         "isNew": false,
-        "title": "(VIDEO) ¿Es un Ovni? Captan extraño objeto cerca del Popocatépetl - CR Hoy",
-        "description": "Google News. Búsqueda: 'Popocatépetl objeto extraño'. Fuente: CR Hoy.",
+        "title": "¿Extraños objetos en el Popocatépetl? Captan inusual tren de luces - El Sol de México",
+        "description": "Google News. Búsqueda: 'Popocatépetl objeto extraño'. Fuente: El Sol de México.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "CR Hoy|https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVU2eE0tSnVuMXFtWDJLU1ZDMXh",
+        "sources": "El Sol de México|https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0IxS01jblpEZjQzajQ5QWhDdlJ",
         "source_count": 2
       }
     },
@@ -2670,8 +2646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.10842139584045,
-          18.76416714440743
+          -98.60975722350067,
+          18.02594172411703
         ]
       },
       "properties": {
@@ -2694,8 +2670,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.81073383323378,
-          18.749089444651574
+          -98.3386034280325,
+          18.795500497442674
+        ]
+      },
+      "properties": {
+        "id": "G5FB57446",
+        "type": "lights_sky",
+        "date": "2026-12-11",
+        "recent": true,
+        "isNew": false,
+        "title": "¿Qué fue esa luz? Captan extraño destello cerca del Popocatépetl - UnoTV",
+        "description": "Google News. Búsqueda: 'Popocatépetl luces OVNI volcán'. Fuente: UnoTV.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "UnoTV|https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWVHQVlUZG9iNzgtcUVyYWZfRmh",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.21312915624806,
+          18.897614181524325
         ]
       },
       "properties": {
@@ -2718,8 +2718,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.3631156242324,
-          18.948129026164313
+          -99.2870041417804,
+          19.022290248476313
         ]
       },
       "properties": {
@@ -2742,8 +2742,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.51458540751209,
-          18.192140069322466
+          -98.17874705370912,
+          18.63024071740105
         ]
       },
       "properties": {
@@ -2766,8 +2766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.3033233126857,
-          19.846515055123476
+          -98.11450502874858,
+          18.106287008302587
         ]
       },
       "properties": {
@@ -2790,8 +2790,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.05186671273839,
-          18.249188519177096
+          -98.57247336193616,
+          18.955775019936898
         ]
       },
       "properties": {
@@ -2814,8 +2814,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.99303056439696,
-          19.948619100432968
+          -98.38100161855292,
+          18.046188184778305
         ]
       },
       "properties": {
@@ -2838,8 +2838,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.57624890292001,
-          18.661966308011145
+          -98.07969644882435,
+          18.135408217322496
         ]
       },
       "properties": {
@@ -2862,8 +2862,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.33538639051095,
-          18.65320362488036
+          -97.84134934110466,
+          18.657511466737194
         ]
       },
       "properties": {
@@ -2886,8 +2886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.85317695444115,
-          19.23549074943623
+          -99.2961933158338,
+          18.343506951700924
         ]
       },
       "properties": {
@@ -2910,8 +2910,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.18662568011972,
-          23.79429047514562
+          -99.63059356423955,
+          24.23918339720243
         ]
       },
       "properties": {
@@ -2934,32 +2934,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.83370997830528,
-          24.12668957593441
-        ]
-      },
-      "properties": {
-        "id": "G90510322",
-        "type": "lights_sky",
-        "date": "2021-02-01",
-        "recent": true,
-        "isNew": false,
-        "title": "Extrañas luces en Playa Miramar; creen que es un Ovni - Hoy Tamaulipas",
-        "description": "Google News. Búsqueda: 'Tamaulipas luces extrañas OVNI'. Fuente: Hoy Tamaulipas.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "Hoy Tamaulipas|https://news.google.com/rss/articles/CBMiowFBVV95cUxNNERWTDNRZ2dHOUhIeWo0a2xITGN",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.8899768072294,
-          23.62916881932935
+          -98.27299652389041,
+          23.474764032659415
         ]
       },
       "properties": {
@@ -2982,8 +2958,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.85012354040028,
-          24.168461756242042
+          -99.91741932305875,
+          24.981801394520158
+        ]
+      },
+      "properties": {
+        "id": "G90510322",
+        "type": "lights_sky",
+        "date": "2021-02-01",
+        "recent": true,
+        "isNew": false,
+        "title": "Extrañas luces en Playa Miramar; creen que es un Ovni - Hoy Tamaulipas",
+        "description": "Google News. Búsqueda: 'Tamaulipas luces extrañas OVNI'. Fuente: Hoy Tamaulipas.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Hoy Tamaulipas|https://news.google.com/rss/articles/CBMiowFBVV95cUxNNERWTDNRZ2dHOUhIeWo0a2xITGN",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.49212229467543,
+          23.34050536899411
         ]
       },
       "properties": {
@@ -3006,8 +3006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.06566382104168,
-          21.837958047811654
+          -95.8594527205785,
+          24.44282060465274
         ]
       },
       "properties": {
@@ -3030,8 +3030,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.54131320422796,
-          24.39469501095971
+          -98.37687349418692,
+          24.80104507915353
         ]
       },
       "properties": {
@@ -3054,8 +3054,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.8524211437543,
-          22.789593083416047
+          -96.02969936082606,
+          21.42994707605055
         ]
       },
       "properties": {
@@ -3078,8 +3078,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.00495892993827,
-          23.93203483718483
+          -97.5238807207804,
+          22.72673556078549
         ]
       },
       "properties": {
@@ -3102,8 +3102,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.12971137049058,
-          23.312232333491842
+          -98.4080797164746,
+          23.235662647599693
         ]
       },
       "properties": {
@@ -3126,8 +3126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.01205124958477,
-          24.84568846801786
+          -99.22947176478176,
+          23.213115076348842
         ]
       },
       "properties": {
@@ -3150,8 +3150,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.42158699051649,
-          23.506329231504644
+          -98.45586180996443,
+          23.990588621540148
         ]
       },
       "properties": {
@@ -3174,8 +3174,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.17110933779907,
-          24.101956781398194
+          -100.99221045541557,
+          25.317366849429792
         ]
       },
       "properties": {
@@ -3198,8 +3198,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.38300581697467,
-          31.940434094771483
+          -117.27611519782991,
+          32.360764496441675
         ]
       },
       "properties": {
@@ -3222,8 +3222,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.38957968254557,
-          32.740059485193235
+          -117.82786222697312,
+          33.485342718169825
         ]
       },
       "properties": {
@@ -3246,8 +3246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.27818723064865,
-          31.71758843710197
+          -116.66832879972361,
+          31.572191179414027
         ]
       },
       "properties": {
@@ -3261,8 +3261,8 @@
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnZJTHgzNXZUOFNlbGxWM2hZN0R|El Sol de México|https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUNfaXA3ZFloR3JENXpXOEJMMlR|MILENIO",
-        "source_count": 4
+        "sources": "El Sol de México|https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnZJTHgzNXZUOFNlbGxWM2hZN0R",
+        "source_count": 2
       }
     },
     {
@@ -3270,8 +3270,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.63533105404571,
-          32.628014984712294
+          -117.50657363708402,
+          31.920870079244203
         ]
       },
       "properties": {
@@ -3285,8 +3285,8 @@
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "Línea Directa Portal|https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ0lIUC1LZHJobFpmXzc1VEN3X2R",
-        "source_count": 2
+        "sources": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ0lIUC1LZHJobFpmXzc1VEN3X2R|Telemundo|Línea Directa Portal|https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR19JTmZQNVg4TXF6T2N3WVRGQnp",
+        "source_count": 4
       }
     },
     {
@@ -3294,8 +3294,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.52270200957003,
-          31.962964543208997
+          -117.33795434962013,
+          33.21592829150968
         ]
       },
       "properties": {
@@ -3318,8 +3318,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.31485215936472,
-          33.483495003561785
+          -116.97641644521167,
+          33.179639184069
         ]
       },
       "properties": {
@@ -3333,31 +3333,7 @@
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "AS México|https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFB4UXJCVldlYy1mV0ZnMDB4b0s|https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWlBWlpSY1BkRkU1TTZjTlkyYk5|Proceso",
-        "source_count": 4
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.00352185643335,
-          31.583780571724184
-        ]
-      },
-      "properties": {
-        "id": "G52DF45D8",
-        "type": "lights_sky",
-        "date": "2022-06-30",
-        "recent": true,
-        "isNew": false,
-        "title": "Revelan qué eran las extrañas luces avistadas desde San Diego y Tijuana - Telemundo",
-        "description": "Google News. Búsqueda: 'Tijuana OVNI luces cielo'. Fuente: Telemundo.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "Telemundo|https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR19JTmZQNVg4TXF6T2N3WVRGQnp",
+        "sources": "AS México|https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFB4UXJCVldlYy1mV0ZnMDB4b0s",
         "source_count": 2
       }
     },
@@ -3366,8 +3342,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.12210020748162,
-          24.2237431618882
+          -116.18133206427703,
+          33.18744095885318
+        ]
+      },
+      "properties": {
+        "id": "G87A71E05",
+        "type": "lights_sky",
+        "date": "2022-06-28",
+        "recent": true,
+        "isNew": false,
+        "title": "Alcaldesa de Tijuana desmiente presunto avistamiento OVNI; \"eran luces de bengala\" - Milenio",
+        "description": "Google News. Búsqueda: 'Tijuana OVNI luces cielo'. Fuente: Milenio.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Milenio|https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUNfaXA3ZFloR3JENXpXOEJMMlR",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.89392779826812,
+          22.651303402275026
         ]
       },
       "properties": {
@@ -3390,8 +3390,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.6492452411975,
-          33.07251150709783
+          -117.98790337286972,
+          32.27809594204677
         ]
       },
       "properties": {
@@ -3414,8 +3414,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.7201246824621,
-          32.702310009566496
+          -116.40707661488798,
+          32.99042916661436
         ]
       },
       "properties": {
@@ -3438,8 +3438,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.24807408155728,
-          18.40435466690596
+          -116.65804581877832,
+          32.11819254618794
+        ]
+      },
+      "properties": {
+        "id": "G64132EA7",
+        "type": "ufo",
+        "date": "2022-06-28",
+        "recent": true,
+        "isNew": false,
+        "title": "Avistamientos de supuestos ovnis en Tijuana y San Diego causan furor en redes sociales - Proceso",
+        "description": "Google News. Búsqueda: 'Tijuana OVNI luces cielo'. Fuente: Proceso.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Proceso|https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWlBWlpSY1BkRkU1TTZjTlkyYk5",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.50979743026076,
+          21.629525605265467
         ]
       },
       "properties": {
@@ -3462,8 +3486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.48860371987452,
-          22.790808464943854
+          -102.07694341248184,
+          23.488375951880116
         ]
       },
       "properties": {
@@ -3486,8 +3510,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.51017494323074,
-          19.77234146082723
+          -89.41434312024985,
+          19.25404234875598
         ]
       },
       "properties": {
@@ -3510,8 +3534,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.53363984137266,
-          19.083778301763292
+          -104.574802528764,
+          24.536109715917103
         ]
       },
       "properties": {
@@ -3534,8 +3558,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.73958168846595,
-          22.10957355448477
+          -103.92399045855134,
+          24.232127062549832
         ]
       },
       "properties": {
@@ -3558,8 +3582,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.920472356636,
-          22.74672876870651
+          -101.60135903924541,
+          22.558764068103134
         ]
       },
       "properties": {
@@ -3582,8 +3606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.87528577641307,
-          24.842530570920268
+          -104.46481566679267,
+          23.37674754284415
         ]
       },
       "properties": {
@@ -3606,8 +3630,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.15467897819103,
-          17.256112452249457
+          -105.88158403840623,
+          19.716618013606325
         ]
       },
       "properties": {
@@ -3630,8 +3654,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.91734443868785,
-          24.86844900194271
+          -98.20745060222974,
+          23.480711619452244
         ]
       },
       "properties": {
@@ -3654,8 +3678,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.07187324659559,
-          22.074793336064147
+          -108.7716210919798,
+          18.259125590725482
         ]
       },
       "properties": {
@@ -3678,8 +3702,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.27190325537761,
-          19.398749919493675
+          -108.22446820804356,
+          18.34850580251905
         ]
       },
       "properties": {
@@ -3702,8 +3726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.76860884236363,
-          39.65159257900282
+          -98.96647858238343,
+          38.16447316633381
         ]
       },
       "properties": {
@@ -3726,8 +3750,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.69209258466377,
-          25.849363874948512
+          -103.72717585947265,
+          27.584655334810186
+        ]
+      },
+      "properties": {
+        "id": "G06FA16FD",
+        "type": "contact",
+        "date": "2026-12-31",
+        "recent": true,
+        "isNew": false,
+        "title": "VIDEO: Bárbara Mori entra en trance y asegura tener contacto con extraterrestres - TV Azteca",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto México'. Fuente: TV Azteca.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "TV Azteca|https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzlGaW1RTGZNX3cybkRQMGJfMTZ",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.17485116899526,
+          21.17054650156452
         ]
       },
       "properties": {
@@ -3750,8 +3798,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.81277905841814,
-          24.924072934309592
+          -102.43142546853596,
+          25.45127311126154
         ]
       },
       "properties": {
@@ -3774,8 +3822,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.97824607931129,
-          22.319074662935964
+          -102.61500404011628,
+          21.709649901677658
         ]
       },
       "properties": {
@@ -3798,8 +3846,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.08442018532597,
-          39.92045437082048
+          -104.68159825074876,
+          20.025398250477842
+        ]
+      },
+      "properties": {
+        "id": "G2A690BB3",
+        "type": "contact",
+        "date": "2026-11-14",
+        "recent": true,
+        "isNew": false,
+        "title": "Estados Unidos suspendió vuelos por arribo extraterrestre: Stephen King - Quinta Fuerza",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto México'. Fuente: Quinta Fuerza.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "MX",
+        "sources": "Quinta Fuerza|https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEpick1lNG0tbktNeHpjeVFUUnQ",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.28004683377817,
+          38.20853431249212
         ]
       },
       "properties": {
@@ -3822,8 +3894,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.43895782226045,
-          20.09827368864558
+          -106.30018743122285,
+          19.05537061636597
         ]
       },
       "properties": {
@@ -3846,32 +3918,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.39363721225892,
-          24.382408730469713
-        ]
-      },
-      "properties": {
-        "id": "G6C7BAC18",
-        "type": "contact",
-        "date": "2026-05-27",
-        "recent": true,
-        "isNew": false,
-        "title": "VIDEO: Piloto de avioneta fue CONTACTADO por extraterrestres en México, y la historia vuelve a ser viral después de más de 50 años - TV Azteca",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto México'. Fuente: TV Azteca.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "MX",
-        "sources": "TV Azteca|https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSGxyT1lSdEU5WEZoU28tcGhObWI",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.91076765254438,
-          26.167170729667006
+          -101.11404563321906,
+          20.357268676742827
         ]
       },
       "properties": {
@@ -3894,8 +3942,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.82421432708028,
-          24.059689004554357
+          -103.87571105792723,
+          24.828748267828782
         ]
       },
       "properties": {
@@ -3918,8 +3966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.34596526072121,
-          24.53815007402277
+          -101.21666802527402,
+          24.378109780337645
         ]
       },
       "properties": {
@@ -3942,8 +3990,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.2578264729857,
-          23.716489376209775
+          -102.33634569629317,
+          23.313475403323483
         ]
       },
       "properties": {
@@ -3966,22 +4014,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.07319580426496,
-          27.447788244036964
+          -100.8659505913737,
+          23.436856410367216
         ]
       },
       "properties": {
-        "id": "G128F7CBD",
+        "id": "G6C7BAC18",
         "type": "contact",
-        "date": "2023-07-28",
+        "date": "2026-05-27",
         "recent": true,
         "isNew": false,
-        "title": "Revelan audio de piloto mexicano que tuvo contacto con OVNIS - MARCA",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto México'. Fuente: MARCA.",
+        "title": "VIDEO: Piloto de avioneta fue CONTACTADO por extraterrestres en México, y la historia vuelve a ser viral después de más de 50 años - TV Azteca",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto México'. Fuente: TV Azteca.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "MX",
-        "sources": "MARCA|https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0x4eG9zenBjSlUwVnNCU1c4Nkd",
+        "sources": "TV Azteca|https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSGxyT1lSdEU5WEZoU28tcGhObWI",
         "source_count": 2
       }
     },
@@ -3990,8 +4038,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.62380743995327,
-          25.12438055511543
+          -100.87860416421033,
+          26.02353220256215
         ]
       },
       "properties": {
@@ -4014,8 +4062,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.79489587902836,
-          25.51836026267664
+          -100.65795075854898,
+          25.566567080485743
         ]
       },
       "properties": {
@@ -4038,8 +4086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.49181357202424,
-          24.62421369462231
+          -101.15982039111438,
+          21.10101778504871
         ]
       },
       "properties": {
@@ -4062,8 +4110,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.46637817515723,
-          24.93290693350663
+          -99.64735054653003,
+          26.66893396756461
         ]
       },
       "properties": {
@@ -4086,8 +4134,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.84953386849475,
-          26.190054252664716
+          -100.29278649886666,
+          24.99631819816066
         ]
       },
       "properties": {
@@ -4110,8 +4158,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.22527582313536,
-          26.223825122974276
+          -99.73385665703225,
+          24.854755227864477
         ]
       },
       "properties": {
@@ -4134,8 +4182,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.90942660164833,
-          23.181986888860962
+          -104.26620112982611,
+          23.960304011608333
         ]
       },
       "properties": {
@@ -4158,8 +4206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.11810989564664,
-          24.73814336411063
+          -100.99395133385062,
+          25.684512903791713
         ]
       },
       "properties": {
@@ -4182,8 +4230,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.0216030258635,
-          25.03026536457123
+          -100.95049251369312,
+          24.757459658075494
         ]
       },
       "properties": {
@@ -4206,8 +4254,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.6646087029676,
-          26.063458457323176
+          -99.37297986637854,
+          25.812574916018626
         ]
       },
       "properties": {
@@ -4230,8 +4278,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.49751405310231,
-          25.50753528701951
+          -100.3429420780729,
+          25.66578187785693
         ]
       },
       "properties": {
@@ -4254,8 +4302,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.65832065127992,
-          20.654732180033367
+          -101.48987067919396,
+          22.40433903382898
         ]
       },
       "properties": {
@@ -4278,8 +4326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.94353556142319,
-          19.882320950206918
+          -102.57101857424001,
+          20.923338330794177
         ]
       },
       "properties": {
@@ -4302,8 +4350,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.41784681455752,
-          24.24556095386513
+          -102.58037726914732,
+          22.42240896282212
         ]
       },
       "properties": {
@@ -4326,8 +4374,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.99939394234853,
-          24.704473863360867
+          -100.86747437049024,
+          24.60795436349877
         ]
       },
       "properties": {
@@ -4350,8 +4398,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.38029855878192,
-          20.34520096456048
+          -103.50215520628768,
+          21.61848734877632
         ]
       },
       "properties": {
@@ -4374,8 +4422,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.64108035389467,
-          22.537275317243875
+          -103.36250144179937,
+          24.637230419006034
         ]
       },
       "properties": {
@@ -4398,8 +4446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.08628176782516,
-          18.518661225918137
+          -102.9795873961999,
+          24.87371641403216
         ]
       },
       "properties": {
@@ -4422,8 +4470,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.5495906212877,
-          18.213619471944888
+          -106.26038963320744,
+          17.705694364570732
         ]
       },
       "properties": {
@@ -4446,8 +4494,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.69121959163851,
-          22.743584012313228
+          -103.97114952160662,
+          25.16882227867138
         ]
       },
       "properties": {
@@ -4470,8 +4518,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.7695148038858,
-          25.01146065346889
+          -103.68284390761598,
+          25.50985930368826
         ]
       },
       "properties": {
@@ -4494,8 +4542,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.8655026002009,
-          24.89457429117591
+          -98.566812865892,
+          20.616965630916887
         ]
       },
       "properties": {
@@ -4518,8 +4566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.79626235514345,
-          20.610109919990542
+          -104.18931946919984,
+          21.31977982523088
         ]
       },
       "properties": {
@@ -4542,8 +4590,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.67177017553061,
-          20.605213418250038
+          -101.75172836776284,
+          21.967221531250505
+        ]
+      },
+      "properties": {
+        "id": "GA509A7C8",
+        "type": "contact",
+        "date": "2027-01-01",
+        "recent": true,
+        "isNew": true,
+        "title": "¡El contacto extraterrestre podría llegar en 2027! ¿Estamos cerca de conocer vida fuera de la Tierra? - TV Azteca Jalisco",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: TV Azteca Jalisco.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "TV Azteca Jalisco|https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkhxUDFqemEtR0dUdG9IQUhaVlh",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.10093207218263,
+          16.674284788703382
         ]
       },
       "properties": {
@@ -4551,14 +4623,14 @@
         "type": "contact",
         "date": "2026-12-31",
         "recent": true,
-        "isNew": true,
+        "isNew": false,
         "title": "Predicciones 2027: ¿Contacto extraterrestre, crisis de la IA o recuperación económica? - El Rancahuaso",
         "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: El Rancahuaso.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "El Rancahuaso|https://news.google.com/rss/articles/CBMixgFBVV95cUxPMXNEMEJ6aXJKMjRueEliS1Q1U1U",
-        "source_count": 2
+        "sources": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYXQ4U2x2dG5Id1JINjVRNUh5UG4|https://news.google.com/rss/articles/CBMixgFBVV95cUxPMXNEMEJ6aXJKMjRueEliS1Q1U1U|El Rancahuaso|Revista Semana",
+        "source_count": 4
       }
     },
     {
@@ -4566,22 +4638,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.40157017423722,
-          22.014491517503746
+          -94.02501797997675,
+          18.76032950447862
         ]
       },
       "properties": {
-        "id": "GC30D1DBF",
+        "id": "G7E4963EA",
         "type": "contact",
         "date": "2026-12-31",
         "recent": true,
-        "isNew": true,
-        "title": "Bárbara Mori asegura haber tenido contacto con extraterrestres y relata qué vio - Periódico Zócalo",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Periódico Zócalo.",
+        "isNew": false,
+        "title": "Bárbara Mori asegura haber tenido contacto con extraterrestres y relata qué vio - Excélsior",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Excélsior.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "Periódico Zócalo|https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbktVMURhM1Znb1cxNzhOM1F4N09",
+        "sources": "Excélsior|https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1cwZkJPcVhQMzJSejZyZTU0c2h",
         "source_count": 2
       }
     },
@@ -4590,32 +4662,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.97498638079915,
-          18.448370297005756
-        ]
-      },
-      "properties": {
-        "id": "GF9C78B13",
-        "type": "contact",
-        "date": "2026-12-31",
-        "recent": true,
-        "isNew": true,
-        "title": "2027, el año que podría cambiar nuestra visión sobre la vida extraterrestre - Cadena SER",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Cadena SER.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Cadena SER|https://news.google.com/rss/articles/CBMizgFBVV95cUxQY21KcThpTmhlYjRFaUdYemhKT2J",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.18316761581585,
-          21.29652658279114
+          -99.42309955910919,
+          16.559565106708206
         ]
       },
       "properties": {
@@ -4638,8 +4686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.04049718164201,
-          15.90401884521015
+          -96.33403898995006,
+          17.676071934632905
         ]
       },
       "properties": {
@@ -4662,8 +4710,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.1897616660371,
-          15.916246005759696
+          -98.98649184464736,
+          17.1111585777132
+        ]
+      },
+      "properties": {
+        "id": "GF9C78B13",
+        "type": "contact",
+        "date": "2026-12-31",
+        "recent": true,
+        "isNew": false,
+        "title": "2027, el año que podría cambiar nuestra visión sobre la vida extraterrestre - Cadena SER",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Cadena SER.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "EWTN News|https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMkRsRHNLYWhyY01VMU5DdElycS1|https://news.google.com/rss/articles/CBMizgFBVV95cUxQY21KcThpTmhlYjRFaUdYemhKT2J|Cadena SER",
+        "source_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.05941992902356,
+          20.59415518501062
         ]
       },
       "properties": {
@@ -4672,12 +4744,12 @@
         "date": "2026-12-30",
         "recent": true,
         "isNew": false,
-        "title": "Predicciones de Baba Vanga para 2027: una enfermedad, crisis económica y contacto extraterrestre - MILENIO",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: MILENIO.",
+        "title": "Predicciones de Baba Vanga para 2027: una enfermedad, crisis económica y contacto extraterrestre - Milenio",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Milenio.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "MILENIO|https://news.google.com/rss/articles/CBMimgFBVV95cUxPYkkza1BPODZjRERQSHJMUkQ4YWl",
+        "sources": "Milenio|https://news.google.com/rss/articles/CBMimgFBVV95cUxPYkkza1BPODZjRERQSHJMUkQ4YWl",
         "source_count": 2
       }
     },
@@ -4686,8 +4758,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.1070379432717,
-          35.491514923013156
+          -100.44228115637046,
+          20.118545803308933
+        ]
+      },
+      "properties": {
+        "id": "G2C1D7936",
+        "type": "contact",
+        "date": "2026-12-31",
+        "recent": true,
+        "isNew": false,
+        "title": "¿Un contacto del tercer tipo con McDonald’s? Así es la increíble sucursal en forma de OVNI en Roswell - Roastbrief",
+        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Roastbrief.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "US",
+        "sources": "Roastbrief|https://news.google.com/rss/articles/CBMizgFBVV95cUxPOU9aN3Y3NEhwUzFBdDhvQ09CVUN",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.7558169364698,
+          36.91783409711043
         ]
       },
       "properties": {
@@ -4710,8 +4806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.35451399797181,
-          -38.95510479270964
+          -64.05432631374404,
+          -40.16304755815796
         ]
       },
       "properties": {
@@ -4734,8 +4830,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -94.63703030451629,
-          22.14866190490018
+          -95.78139125852854,
+          22.044812704655403
         ]
       },
       "properties": {
@@ -4758,80 +4854,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.92315365618727,
-          15.158052826306974
-        ]
-      },
-      "properties": {
-        "id": "G237928B7",
-        "type": "contact",
-        "date": "2026-12-12",
-        "recent": true,
-        "isNew": false,
-        "title": "EE. UU. desclasifica nuevos archivos sobre ovnis: un documento reveló el supuesto hallazgo de un “cuerpo extraterrestre” - Revista Semana",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Revista Semana.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Revista Semana|https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYXQ4U2x2dG5Id1JINjVRNUh5UG4",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -100.28433876827873,
-          17.74258814881499
-        ]
-      },
-      "properties": {
-        "id": "G25C78F41",
-        "type": "contact",
-        "date": "2026-10-06",
-        "recent": true,
-        "isNew": false,
-        "title": "Un científico define la fecha en que los extraterrestres contactarán a la humanidad: “Nuestra especie se está volviendo más hábil para reconocer signos de vida” - Yahoo",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: Yahoo.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "Yahoo|https://news.google.com/rss/articles/CBMirgFBVV95cUxPZG42NExaS1ZlcWpmXzlNRmQxWlQ",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.89448089539215,
-          23.165014567829765
-        ]
-      },
-      "properties": {
-        "id": "G854273E3",
-        "type": "contact",
-        "date": "2026-12-14",
-        "recent": true,
-        "isNew": false,
-        "title": "Desde una misteriosa enfermedad al contacto extraterrestre: las 5 predicciones de Baba Vanga para 2027 - eldoce",
-        "description": "Google News. Búsqueda: 'extraterrestre contacto'. Fuente: eldoce.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "US",
-        "sources": "eldoce|https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMks5WElRbDlEbVYxaDEzd1JwNHR",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.14192347147741,
-          17.36342472814822
+          -97.36767279238173,
+          23.435626459781684
         ]
       },
       "properties": {
@@ -4854,22 +4878,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.8674456531369,
-          17.055720443118975
+          -97.33615490557311,
+          17.98328961178788
         ]
       },
       "properties": {
-        "id": "GA381A1B4",
-        "type": "ufo",
-        "date": "2026-12-22",
+        "id": "G268FCFCE",
+        "type": "sound",
+        "date": "2026-12-11",
         "recent": true,
         "isNew": false,
-        "title": "Arquidiócesis de Washington destituye a importante exorcista por comentarios sobre ovnis y actividad demoníaca - EWTN News",
-        "description": "Google News. Búsqueda: 'ovni avistamiento'. Fuente: EWTN News.",
+        "title": "Pentágono publica nuevos archivos sobre ovnis: revelan misterioso objeto \"parecido al humo\" avistado en 2026 - Univision",
+        "description": "Google News. Búsqueda: 'ovni avistamiento'. Fuente: Univision.",
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "US",
-        "sources": "EWTN News|https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMkRsRHNLYWhyY01VMU5DdElycS1",
+        "sources": "Univision|https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMWwtYnJjdHZVQlc1Q0g4ODV0cXV",
         "source_count": 2
       }
     },
@@ -4878,8 +4902,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.96205058533116,
-          18.526360691273492
+          -95.84260999756572,
+          14.651921519404423
         ]
       },
       "properties": {
@@ -4902,8 +4926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.92253586614136,
-          37.07033134620945
+          -119.48604504650432,
+          37.03125357249151
         ]
       },
       "properties": {
@@ -4926,8 +4950,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.07064495156784,
-          19.09531748101326
+          -104.62574389812053,
+          16.004105221380108
         ]
       },
       "properties": {
@@ -4950,8 +4974,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -94.63412634271799,
-          20.39516494801336
+          -94.31369907291281,
+          14.349965622790592
         ]
       },
       "properties": {
@@ -4974,8 +4998,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.48661687644189,
-          -37.380288018401096
+          -71.60154891712824,
+          -35.94054280112914
         ]
       },
       "properties": {
@@ -4998,8 +5022,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.22169937738381,
-          16.3912750455302
+          -102.89885437652809,
+          15.583887687971135
         ]
       },
       "properties": {
@@ -5022,8 +5046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.19727913090611,
-          14.271452785292844
+          -99.74389661448237,
+          20.638465372392545
         ]
       },
       "properties": {
@@ -5046,8 +5070,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.75761953895939,
-          -10.420543151221844
+          -49.11633581096854,
+          -10.69337054065157
         ]
       },
       "properties": {
@@ -5070,8 +5094,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -48.011755965350204,
-          -13.58470722247177
+          -51.928288362683375,
+          -15.187252008420812
         ]
       },
       "properties": {
@@ -5094,8 +5118,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.9904064090116,
-          -13.643132209374992
+          -53.574987040319435,
+          -14.890792590242667
         ]
       },
       "properties": {
@@ -5118,8 +5142,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -48.421925622307946,
-          -11.401429097384668
+          -47.64902229134452,
+          -14.030912946696864
         ]
       },
       "properties": {
@@ -5142,8 +5166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -48.43099420464425,
-          -18.651337719869062
+          -52.521399025632235,
+          -15.492328241452341
         ]
       },
       "properties": {
@@ -5166,8 +5190,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -53.289019505281495,
-          -16.15909314893517
+          -52.959517783105284,
+          -15.47162970703343
         ]
       },
       "properties": {
@@ -5190,8 +5214,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.70442203232316,
-          -14.353838131185572
+          -50.338566175117194,
+          -12.202484618092797
         ]
       },
       "properties": {
@@ -5214,8 +5238,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.02973658340442,
-          -15.245869089039623
+          -53.74776834959009,
+          -12.378191929644535
         ]
       },
       "properties": {
@@ -5238,8 +5262,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -50.64133069950027,
-          -14.10721368209724
+          -52.161606315327155,
+          -13.930249477418496
         ]
       },
       "properties": {
@@ -5262,8 +5286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.71090423609587,
-          -16.069515594088603
+          -48.221486111607604,
+          -12.362337470802208
         ]
       },
       "properties": {
@@ -5286,8 +5310,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.095430423473864,
-          -12.832423443542678
+          -49.94120420579766,
+          -12.474812164108146
         ]
       },
       "properties": {
@@ -5310,8 +5334,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -53.30659248589255,
-          -14.868040874381926
+          -52.2491147087888,
+          -13.519774537791564
         ]
       },
       "properties": {
@@ -5334,8 +5358,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -53.76654994125561,
-          -14.870888807424805
+          -50.749826555726415,
+          -10.047630872331709
         ]
       },
       "properties": {
@@ -5358,8 +5382,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -52.87314434345788,
-          -14.097976850433188
+          -52.120456275038094,
+          -13.648581357344996
         ]
       },
       "properties": {
@@ -5382,8 +5406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.54180933610567,
-          -11.423825464537911
+          -50.26398471051888,
+          -12.861264765257594
         ]
       },
       "properties": {
@@ -5406,8 +5430,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.09344279236917,
-          -13.130751245820786
+          -52.26914951037023,
+          -16.013457530458865
         ]
       },
       "properties": {
@@ -5430,8 +5454,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.58544704727184,
-          -14.534626560042822
+          -51.57328210294443,
+          -15.818966679237013
         ]
       },
       "properties": {
@@ -5454,8 +5478,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -55.56419094156431,
-          -9.294331306017753
+          -53.789197951166905,
+          -17.45497074909014
         ]
       },
       "properties": {
@@ -5478,8 +5502,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -47.65362230182988,
-          -13.564287349952505
+          -56.6900668187231,
+          -13.233136247174452
         ]
       },
       "properties": {
@@ -5502,8 +5526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -55.998942545296345,
-          -9.438869363560144
+          -51.75324707741511,
+          -18.08718814190791
         ]
       },
       "properties": {
@@ -5526,32 +5550,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -55.92734678489465,
-          -12.049787970942532
-        ]
-      },
-      "properties": {
-        "id": "GCB4C87A1",
-        "type": "ufo",
-        "date": "2026-07-10",
-        "recent": true,
-        "isNew": false,
-        "title": "Governo dos EUA divulga vídeo de OVINI registrado por militares em 2025 - Portal 98 FM Natal",
-        "description": "Google News. Búsqueda: 'fenômeno aéreo não identificado'. Fuente: Portal 98 FM Natal.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "BR",
-        "sources": "Portal 98 FM Natal|https://news.google.com/rss/articles/CBMingFBVV95cUxQSk9DSXJURmxpSlA2TzBYdHBQQjV",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -54.66384072155605,
-          -18.98414554113124
+          -52.55402398097978,
+          -12.070195521693234
         ]
       },
       "properties": {
@@ -5574,8 +5574,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -48.46415167088123,
-          -11.73266949842096
+          -49.35235538933136,
+          -17.288648534074973
         ]
       },
       "properties": {
@@ -5598,8 +5598,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.9159400078804,
-          -15.93177861284202
+          -53.375615022424114,
+          -15.292957776747333
         ]
       },
       "properties": {
@@ -5622,8 +5622,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.78057460162294,
-          42.30883441768633
+          -50.49300861937827,
+          -13.502641032092068
+        ]
+      },
+      "properties": {
+        "id": "G2C3D9042",
+        "type": "lights_sky",
+        "date": "2026-05-09",
+        "recent": true,
+        "isNew": false,
+        "title": "OVNIs: Astronautas viram luz vermelha misteriosa no espaço; veja relato - CNN Brasil",
+        "description": "Google News. Búsqueda: 'fenômeno aéreo não identificado'. Fuente: CNN Brasil.",
+        "witnesses": 0,
+        "credibility": "BAJA (señal noticiosa)",
+        "country": "BR",
+        "sources": "CNN Brasil|https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWY5TlFJZHZQYlRGNVpqTV9yVGp",
+        "source_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.468427064300926,
+          24.588883903281243
         ]
       },
       "properties": {
@@ -5646,8 +5670,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.011537000849756,
-          -6.6758479353069475
+          -167.39287132053883,
+          2.8185409607986927
         ]
       },
       "properties": {
@@ -5670,8 +5694,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -147.76670731353155,
-          59.19183606605246
+          100.58876058550572,
+          34.699303724015195
         ]
       },
       "properties": {
@@ -5694,8 +5718,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          83.9510042555618,
-          48.76514050201665
+          106.50891117275825,
+          32.84974926098974
         ]
       },
       "properties": {
@@ -5718,8 +5742,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -164.93511837868218,
-          36.69092337692463
+          -163.69081725277383,
+          24.9211897729473
         ]
       },
       "properties": {
@@ -5742,8 +5766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.17098457835775,
-          38.4390713791803
+          -117.04605423834218,
+          37.9326952254831
         ]
       },
       "properties": {
@@ -5766,8 +5790,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.25023089978076,
-          11.646540830238592
+          -13.392944823766385,
+          -17.623863434321045
         ]
       },
       "properties": {
@@ -5790,8 +5814,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.70615062869757,
-          -1.305428395927315
+          -112.49265230582503,
+          18.86230420110121
         ]
       },
       "properties": {
@@ -5814,8 +5838,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.00704526307894,
-          -22.979375640695046
+          107.85990383644543,
+          -53.30776792072598
         ]
       },
       "properties": {
@@ -5838,8 +5862,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.52369255621585,
-          47.26477931911964
+          25.270221343978676,
+          -1.6824139333085597
         ]
       },
       "properties": {
@@ -5862,8 +5886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          47.43936972850099,
-          25.893760027312908
+          -137.12392938739686,
+          -40.65655114094875
         ]
       },
       "properties": {
@@ -5886,8 +5910,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.757456975323265,
-          -50.39646411910764
+          112.93943194883735,
+          -29.744331819413055
         ]
       },
       "properties": {
@@ -5910,8 +5934,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -108.61788331740276,
-          -53.89473991496212
+          -93.69914502973418,
+          -56.10819244309483
         ]
       },
       "properties": {
@@ -5934,8 +5958,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          134.56604650234505,
-          10.815989564611314
+          -0.2722444941922504,
+          63.7459775091733
         ]
       },
       "properties": {
@@ -5958,8 +5982,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -52.5664716846253,
-          30.439495096442002
+          41.167137710731,
+          32.56107198773452
         ]
       },
       "properties": {
@@ -5982,8 +6006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          169.69548593808878,
-          66.9380607889877
+          -66.04988911745507,
+          -2.897163309086757
         ]
       },
       "properties": {
@@ -6006,8 +6030,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          52.31421267311326,
-          31.797981682955932
+          52.95001468439745,
+          34.02439313894848
         ]
       },
       "properties": {
@@ -6030,8 +6054,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.508825446929848,
-          -1.9531232620922836
+          -101.11800526523295,
+          -2.5108348698994547
         ]
       },
       "properties": {
@@ -6054,8 +6078,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.70641200229278,
-          69.14835442251291
+          -114.30529663952046,
+          13.214530550797988
         ]
       },
       "properties": {
@@ -6078,8 +6102,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -125.03774972883363,
-          16.52114115220968
+          -163.97078034275688,
+          16.78310338026418
         ]
       },
       "properties": {
@@ -6102,8 +6126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.417903340768987,
-          -49.86588239764509
+          -21.037691757816646,
+          -38.08117821733915
         ]
       },
       "properties": {
@@ -6126,8 +6150,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.9872007135370495,
-          -31.915974055283414
+          159.98928372614716,
+          40.11054229679522
         ]
       },
       "properties": {
@@ -6150,8 +6174,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.345975938753128,
-          22.5339738767764
+          -151.28872362859695,
+          -17.049359452991652
         ]
       },
       "properties": {
@@ -6174,8 +6198,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.51940669211592,
-          -49.77477725249921
+          -77.9257007035967,
+          -51.72523673874665
         ]
       },
       "properties": {
@@ -6198,8 +6222,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -141.8223721572165,
-          8.080857753943661
+          164.63165023916258,
+          -55.15945185629688
         ]
       },
       "properties": {
@@ -6222,8 +6246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.241996703788658,
-          20.778031526232837
+          -47.48683637743564,
+          68.69918576452937
         ]
       },
       "properties": {
@@ -6246,8 +6270,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -11.810737670598428,
-          -49.667033790510814
+          -112.10555495110107,
+          57.030012716591486
         ]
       },
       "properties": {
@@ -6270,8 +6294,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -138.32253585235318,
-          46.134730852042054
+          -114.63966046477191,
+          -29.76028866217126
         ]
       },
       "properties": {
@@ -6294,8 +6318,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          40.3789992437419,
-          12.185176139208323
+          -48.7529457380881,
+          -19.639475344649718
         ]
       },
       "properties": {
@@ -6318,8 +6342,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          168.0924096489734,
-          3.9309178556771798
+          94.47434534847343,
+          18.860361928384776
         ]
       },
       "properties": {
@@ -6342,8 +6366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.2664853264281,
-          -39.33207137687202
+          -61.666696454291255,
+          -38.27357681178677
         ]
       },
       "properties": {
@@ -6366,8 +6390,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.48105897596656,
-          16.737903718244226
+          -65.54732362578201,
+          19.539032687851574
         ]
       },
       "properties": {
@@ -6390,8 +6414,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -61.91844945047272,
-          -36.75483306603965
+          -64.17848568553808,
+          -37.654006451108145
         ]
       },
       "properties": {
@@ -6405,8 +6429,8 @@
         "witnesses": 0,
         "credibility": "BAJA (señal noticiosa)",
         "country": "—",
-        "sources": "Inexplicata (es)|https://inexplicata.blogspot.com/2026/12/argentina-pilot-witnesses-ufos-over.htm",
-        "source_count": 2
+        "sources": "https://inexplicata.blogspot.com/2026/12/argentina-pilot-witnesses-ufos-over.htm|https://inexplicata.blogspot.com/2026/12/argentina-day-ufo-brought-mar-del-plata|Inexplicata (es)",
+        "source_count": 3
       }
     },
     {
@@ -6414,32 +6438,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.04642684113927,
-          -40.335111697711106
-        ]
-      },
-      "properties": {
-        "id": "G7BC8644D",
-        "type": "ufo",
-        "date": "2026-12-14",
-        "recent": true,
-        "isNew": false,
-        "title": "Argentina: The Day a UFO Brought Mar Del Plata to a Standstill",
-        "description": "RSS: Inexplicata (es). Fuente: https://inexplicata.blogspot.com/2026/12/argentina-day-ufo-b.",
-        "witnesses": 0,
-        "credibility": "BAJA (señal noticiosa)",
-        "country": "—",
-        "sources": "Inexplicata (es)|https://inexplicata.blogspot.com/2026/12/argentina-day-ufo-brought-mar-del-plata",
-        "source_count": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.31175132880179,
-          50.25578877207515
+          160.81352458892434,
+          -2.0727419235171496
         ]
       },
       "properties": {
@@ -6462,8 +6462,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.61093526120696,
-          -9.795672052777133
+          -76.25886706598634,
+          -10.591677611535465
         ]
       },
       "properties": {
@@ -6486,8 +6486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -69.86477447727928,
-          -35.05736766777269
+          -71.50825656666339,
+          -33.732565341905804
         ]
       },
       "properties": {
@@ -6510,8 +6510,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.59166014767705,
-          -37.68930602212181
+          -65.18273690064896,
+          -36.975753319771776
         ]
       },
       "properties": {
@@ -6534,8 +6534,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          61.52604375759998,
-          51.993439091332945
+          -140.666751234518,
+          -21.78031845486087
         ]
       },
       "properties": {
@@ -6558,8 +6558,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.61739261921942,
-          16.41028706491911
+          -67.39818889615259,
+          16.742300899677126
         ]
       },
       "properties": {
@@ -6582,8 +6582,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.44465385311007,
-          18.001837306472034
+          -68.14751011316537,
+          19.17505416748882
         ]
       },
       "properties": {
@@ -6606,8 +6606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -153.15030962674646,
-          -27.12957530920572
+          161.13688841156403,
+          56.620550311290074
         ]
       },
       "properties": {
@@ -6630,8 +6630,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.05343501755837,
-          -34.866184485623386
+          -72.41120474490563,
+          -36.46231626013596
         ]
       },
       "properties": {
@@ -6654,8 +6654,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          83.99300386488969,
-          67.08994209495152
+          -22.836978363343633,
+          39.58109016052778
         ]
       },
       "properties": {
@@ -6678,8 +6678,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -135.9426899417115,
-          41.43235119232345
+          106.58856707513297,
+          -18.187735370549397
         ]
       },
       "properties": {
@@ -6702,8 +6702,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.85064798809373,
-          -12.272275344492115
+          -52.86974542303908,
+          -30.701913191809652
         ]
       },
       "properties": {
@@ -6726,8 +6726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          50.642275649497094,
-          -35.48908643794958
+          -17.76203451840007,
+          -53.162841851634525
         ]
       },
       "properties": {
@@ -6750,8 +6750,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.4748023480615,
-          17.591877208260676
+          -64.62490979064717,
+          18.778468496059226
         ]
       },
       "properties": {
@@ -6774,8 +6774,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.18736972281553,
-          19.692989907946693
+          -65.03485677112003,
+          17.5063228337344
         ]
       },
       "properties": {
@@ -6798,8 +6798,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.46339097508202,
-          23.083352520320442
+          -101.83862393897601,
+          25.0036066239992
         ]
       },
       "properties": {
